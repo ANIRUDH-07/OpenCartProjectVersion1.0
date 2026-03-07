@@ -1,0 +1,70 @@
+08:17:02.113 [main] INFO  testCases.TC003_DDT - account page launched
+08:17:07.132 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:17:07.132 [main] INFO  testCases.TC003_DDT - homepage launched
+08:17:07.619 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:17:08.714 [main] INFO  testCases.TC003_DDT - account page launched
+08:21:43.540 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:21:43.549 [main] INFO  testCases.TC003_DDT - homepage launched
+08:21:44.386 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:21:45.064 [main] INFO  testCases.TC003_DDT - account page launched
+08:21:49.560 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:21:49.562 [main] INFO  testCases.TC003_DDT - homepage launched
+08:21:49.977 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:21:50.878 [main] INFO  testCases.TC003_DDT - account page launched
+08:21:55.337 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:21:55.339 [main] INFO  testCases.TC003_DDT - homepage launched
+08:21:56.068 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:21:57.313 [main] INFO  testCases.TC003_DDT - account page launched
+08:22:01.626 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:22:01.627 [main] INFO  testCases.TC003_DDT - homepage launched
+08:22:02.211 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:22:03.367 [main] INFO  testCases.TC003_DDT - account page launched
+08:22:07.692 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:22:07.692 [main] INFO  testCases.TC003_DDT - homepage launched
+08:22:08.110 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:22:09.110 [main] INFO  testCases.TC003_DDT - account page launched
+08:22:13.459 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:22:13.462 [main] INFO  testCases.TC003_DDT - homepage launched
+08:22:13.937 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:22:14.319 [main] INFO  testCases.TC003_DDT - account page launched
+08:23:10.275 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:23:10.284 [main] INFO  testCases.TC003_DDT - homepage launched
+08:23:11.166 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:23:11.983 [main] INFO  testCases.TC003_DDT - account page launched
+08:23:17.581 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:23:17.585 [main] INFO  testCases.TC003_DDT - homepage launched
+08:23:18.194 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:23:19.284 [main] INFO  testCases.TC003_DDT - account page launched
+08:23:23.492 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:23:23.492 [main] INFO  testCases.TC003_DDT - homepage launched
+08:23:23.998 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:23:24.419 [main] INFO  testCases.TC003_DDT - account page launched
+08:23:29.273 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:23:29.273 [main] INFO  testCases.TC003_DDT - homepage launched
+08:23:29.799 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:23:30.268 [main] INFO  testCases.TC003_DDT - account page launched
+08:23:35.107 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:23:35.107 [main] INFO  testCases.TC003_DDT - homepage launched
+08:23:35.655 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:23:36.927 [main] INFO  testCases.TC003_DDT - account page launched
+08:23:41.248 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:23:41.248 [main] INFO  testCases.TC003_DDT - homepage launched
+08:23:41.699 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:23:42.147 [main] INFO  testCases.TC003_DDT - account page launched
+08:45:39.699 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:45:39.702 [main] INFO  testCases.TC003_DDT - homepage launched
+08:45:40.449 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:45:41.009 [main] INFO  testCases.TC003_DDT - account page launched
+08:45:46.065 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:45:46.065 [main] INFO  testCases.TC003_DDT - homepage launched
+08:45:46.718 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:45:48.300 [main] INFO  testCases.TC003_DDT - account page launched
+08:45:52.684 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:45:52.685 [main] INFO  testCases.TC003_DDT - homepage launched
+08:45:53.520 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:45:54.891 [main] INFO  testCases.TC003_DDT - account page launched
+08:45:59.112 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:45:59.113 [main] INFO  testCases.TC003_DDT - homepage launched
+08:45:59.694 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:46:00.915 [main] INFO  testCases.TC003_DDT - account page launched
+08:46:05.221 [main] INFO  testCases.TC003_DDT - data driven test TC003 started

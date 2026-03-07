@@ -1,0 +1,13 @@
+08:46:05.221 [main] INFO  testCases.TC003_DDT - homepage launched
+08:46:05.811 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:46:06.946 [main] INFO  testCases.TC003_DDT - account page launched
+08:46:11.165 [main] INFO  testCases.TC003_DDT - data driven test TC003 started
+08:46:11.165 [main] INFO  testCases.TC003_DDT - homepage launched
+08:46:11.688 [main] INFO  testCases.TC003_DDT - log-in page launched
+08:46:12.936 [main] INFO  testCases.TC003_DDT - account page launched
+21:56:46.112 [main] INFO  testCases.TC001_AccountRegistration - validating test TC001
+21:56:47.328 [main] INFO  testCases.TC001_AccountRegistration - Entered first name
+21:56:47.459 [main] INFO  testCases.TC001_AccountRegistration - Entered last name
+21:56:47.593 [main] INFO  testCases.TC001_AccountRegistration - Entered gmail
+21:56:47.716 [main] INFO  testCases.TC001_AccountRegistration - Entered number
+21:56:49.407 [main] INFO  testCases.TC001_AccountRegistration - finished implementing TC001
